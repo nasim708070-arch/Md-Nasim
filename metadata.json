@@ -1,0 +1,6 @@
+{
+  "name": "বাঘো পাড়া ঠিকেবাহিনী",
+  "description": "বাঘো পাড়া ঠিকেবাহিনীর দৈনিক কাজের হিসাব, সদস্যদের প্রোফাইল ও সম্পূর্ণ এডমিন প্যানেলসহ একক ফাইলের ৩ডি ওয়েবসাইট।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
